@@ -40,4 +40,4 @@ Cadence/
 
 The application will replace the full visible Tauri/Svelte product with native SwiftUI. The first production-safe path is a narrow bridge to the existing Rust catalog/playback engine while native presentation, state, accessibility, media controls, secure persistence, and diagnostics are implemented in Swift. Engine services can be ported to Swift only after fixture and runtime parity are proven.
 
-See `../docs/NATIVE-SWIFTUI-MIGRATION-MINDMAP.md` for the complete scope, repair backlog, performance plan, and delivery gates.
+See `Documentation/NATIVE-SWIFTUI-MIGRATION-MINDMAP.md` for the complete scope, repair backlog, performance plan, and delivery gates.

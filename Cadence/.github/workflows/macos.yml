@@ -1,0 +1,25 @@
+name: Cadence macOS
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-test:
+    name: Build and test Cadence
+    runs-on: macos-14
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Report Swift toolchain
+        run: swift --version
+
+      - name: Build release executable
+        run: swift build --configuration release
+
+      - name: Run foundation tests
+        run: swift test --parallel
